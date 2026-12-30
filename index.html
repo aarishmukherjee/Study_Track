@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Track</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <h2>✦ Study Track</h2>
+    <nav>
+      <a href="#home">Overview</a>
+      <a href="#assignments">Assignments</a>
+      <a href="#timer">Study Timer</a>
+      <a href="#progress">Progress</a>
+    </nav>
+    <button id="openSettings">🎨 Change Background</button>
+  </aside>
+
+  <main id="home">
+    <header>
+      <div>
+        <p class="eyebrow">YOUR STUDY SPACE</p>
+        <h1>Hey there! ✦</h1>
+        <p>Ready to make today productive?</p>
+      </div>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <p>✦ YOUR DAILY RESET</p>
+        <h2>Make today count.</h2>
+        <p>One task at a time. You've got this.</p>
+        <a href="#assignments">View assignments →</a>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article><span>Total assignments</span><strong id="total">0</strong></article>
+      <article><span>Completed</span><strong id="completed">0</strong></article>
+      <article><span>Still to do</span><strong id="remaining">0</strong></article>
+      <article><span>Your progress</span><strong id="percentage">0%</strong></article>
+    </section>
+
+    <section class="panel" id="assignments">
+      <div class="section-heading">
+        <h2>My assignments</h2>
+        <button id="addButton">+ Add task</button>
+      </div>
+
+      <form id="assignmentForm" class="hidden">
+        <input id="taskName" placeholder="Assignment name" required>
+        <select id="subject">
+          <option>Math</option>
+          <option>Science</option>
+          <option>English</option>
+          <option>Social Studies</option>
+          <option>World Language</option>
+          <option>Art</option>
+          <option>Music</option>
+          <option>Other</option>
+        </select>
+        <input id="dueDate" type="date" required>
+        <select id="priority">
+          <option>Low</option>
+          <option selected>Medium</option>
+          <option>High</option>
+        </select>
+        <button type="submit">Save assignment</button>
+        <button type="button" id="cancelButton">Cancel</button>
+      </form>
+
+      <div class="filters">
+        <button data-filter="all" class="selected">All</button>
+        <button data-filter="active">To do</button>
+        <button data-filter="completed">Completed</button>
+      </div>
+
+      <div id="assignmentList">
+        <p class="empty">Your assignment list is empty. Add your first task!</p>
+      </div>
+    </section>
+
+    <section class="panel" id="timer">
+      <h2>Study timer</h2>
+      <div class="timer-modes">
+        <button data-minutes="25">Study · 25 min</button>
+        <button data-minutes="5">Short break · 5 min</button>
+        <button data-minutes="15">Long break · 15 min</button>
+      </div>
+      <div id="timerDisplay">25:00</div>
+      <button id="startTimer">Start</button>
+      <button id="resetTimer">Reset</button>
+    </section>
+
+    <section class="panel" id="progress">
+      <h2>Your progress</h2>
+      <div class="progress-track">
+        <div id="progressBar"></div>
+      </div>
+      <p id="progressMessage">You're just getting started!</p>
+    </section>
+
+    <section class="quote">
+      <p>✦ A LITTLE MOTIVATION</p>
+      <h2 id="quoteText">"The secret of getting ahead is getting started."</h2>
+      <p id="quoteAuthor">— Mark Twain</p>
+      <button id="newQuote">New quote ↗</button>
+    </section>
+
+    <footer>Made for your next big idea. ✦ Study Track</footer>
+  </main>
+
+  <div id="settings" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeSettings" class="close">×</button>
+      <h2>Choose your background 🎨</h2>
+      <p>Make your study space your own.</p>
+      <div id="themeOptions">
+        <button data-theme="Cloud">Cloud</button>
+        <button data-theme="Ocean">Ocean</button>
+        <button data-theme="Cherry Red">Cherry Red ❤️</button>
+        <button data-theme="Sakura">Sakura</button>
+        <button data-theme="Mint">Mint</button>
+        <button data-theme="Peach">Peach</button>
+        <button data-theme="Lemon">Lemon</button>
+        <button data-theme="Sky">Sky</button>
+        <button data-theme="Midnight">Midnight</button>
+        <button data-theme="Dark Purple">Dark Purple</button>
+      </div>
+      <p>Or choose your own color:</p>
+      <input type="color" id="customColor" value="#F4F7FC">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
