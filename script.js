@@ -15,7 +15,8 @@ const quotes = [
   ["Believe you can and you're halfway there.", "Theodore Roosevelt"],
   ["A little progress each day adds up to big results.", "Study Track"],
   ["Start where you are. Use what you have. Do what you can.", "Arthur Ashe"]
-];
+  ["Don't chase success. Chase excellence, and succes will chase you.","Aarish Mukherjee"]
+  ["Be someone your younger self would look up to.", "Amay Bhardwaj"]
 
 function save() {
   localStorage.setItem(
